@@ -34,7 +34,7 @@ Reads `~/.claude/history.jsonl` (your prompts) — local only, no network. Suppo
 - **Personal rules** (names, orgs, envs, tools, this user's preferences) → update the auto-memory feedback files: change the existing rule in place, never append a second version. Show the diff.
 - **Harness rules** (any user would want them) → the build-rite repo, on a branch, as a draft PR. Write them generically: no names, dates, prompt text, orgs or metrics in that public repo. Follow **Confirmation before posting** for the push.
 - **Memory = current state only.** For each memory file: finished or superseded facts → delete; history of how a decision changed → keep only the current decision; duplicates → merge into one file; update `MEMORY.md` to match. Before deleting, copy the folder to `~/.claude/memory-backup-<date>/`.
-- **Stalled work** → if `cnd` is on PATH, `cnd status` and list initiatives idle 14+ days; on the user's word, add each as `cnd need <ini> "Keep or close?" -a "k:Keep" -a "c:Close" -a "l:Later"`. No `cnd` → list them in the reply.
+- **Stalled work** → list each stalled item with its last date and ask keep, park (with a date) or close. Hold at most 3 active; record the answer where the user tracks work.
 - A rule that fixes tooling (harness, orchestrator) is accepted only if the scorecard or readers show the problem 3+ times this month.
 
 ## 5. Close
