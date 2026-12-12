@@ -114,4 +114,9 @@ done
 
 [ -n "$claude_part" ] && out="${out} | ${claude_part}"
 
+# /br-retro reminder: opt-in once ~/.claude/retro exists; due 30 days after the last scorecard
+if [ -d "$HOME/.claude/retro" ] && [ -z "$(find "$HOME/.claude/retro" -maxdepth 1 -name '????-??-??.json' -mtime -30 2>/dev/null | head -1)" ]; then
+  out="${out}${SEP}${YELLOW}retro due${R}"
+fi
+
 printf '%s' "$out"

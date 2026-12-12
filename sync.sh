@@ -281,6 +281,7 @@ sync_br   "commands"  "br-*.md"
 sync_br   "rules"     "br-*.md"
 sync_br   "reference" "*.md"
 sync_br   "reference/health" "*"
+sync_br   "reference/retro" "*"
 for f in CLAUDE.md settings.json statusline-command.sh; do sync_file --guard "$SRC/$f" "$TARGET/$f" "$f"; done
 
 # Optional: register the repo for code-review-graph cross-repo search (idempotent).

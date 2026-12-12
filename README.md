@@ -92,6 +92,7 @@ alias br-sync='curl -sSf https://raw.githubusercontent.com/abhishekvm/build-rite
 | `/br-review` | Built-in `/code-review` + intent check, dedup, and author-aware fixing/posting; `loop` → review, fix, re-review until clean |
 | `/br-health` | Independent audit (code + runtime + cloud + CI/CD) → verified, ranked findings → local report + docs + issues; `quick` = single-pass `/ponytail-audit` review |
 | `/br-cleanup` | Merge if ready → close issues → delete branch → pull default |
+| `/br-retro` | Monthly retro on how you work with Claude: scorecard from your prompt history → repeated corrections become rules → memory kept to current facts. Local only; the status line shows `retro due` after 30 days |
 
 A fast model handles init/plan/impl well. Use your strongest reasoning model for review/health — the analysis commands benefit most from capability. (As of writing: Sonnet for the former, Opus for the latter; adjust as model tiers shift.)
 
@@ -124,6 +125,7 @@ A fast model handles init/plan/impl well. Use your strongest reasoning model for
 | Project code changed significantly | `/br-health` |
 | CLAUDE.md drifted from reality | `/br-health` → "Update CLAUDE.md?" → `/br-init` |
 | PR merged | `/br-cleanup` |
+| Status line says `retro due` | `/br-retro` |
 
 ## Rules
 
